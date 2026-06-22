@@ -14,4 +14,4 @@ Sto imparando a usare Git, GitHub e Claude Code per gestire progetti software.
 
 ## Contatti
 
-Puoi contattarmi via email.
+Puoi contattarmi via email: lorenzoferretti05@gmail.com
